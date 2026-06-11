@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IA Preditiva — Kaíque Nascimento</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <span class="logo">Kaíque dev works.</span>
+    <a href="index.html" class="btn-voltar">Portfólio</a>
+  </header>
+
+  <!-- ① HERO -->
+  <section class="hero">
+    <div>
+      <p class="hero-tag">Projeto — Machine Learning</p>
+      <h1>IA <span class="destaque">Preditiva</span><br />aplicada a negócios.</h1>
+      <p class="hero-desc">Modelos que aprendem com o seu histórico e antecipam o que vai acontecer — antes que aconteça.</p>
+      <div class="hero-pills">
+        <span class="hero-pill">Python · Scikit-learn · Django</span>
+        <span class="hero-pill">2025 – 2026</span>
+        <span class="hero-pill">Em produção</span>
+      </div>
+      <a href="#contato" class="btn">Falar sobre o projeto</a>
+    </div>
+    <div class="hero-num" aria-hidden="true">01</div>
+  </section>
+
+  <!-- ② VISÃO GERAL — assimétrico, sticky left -->
+  <section class="visao reveal" id="visao">
+    <div class="visao-left">
+      <div class="secao-label">Sobre o projeto</div>
+      <h2 class="secao-titulo">O que é <span class="destaque">IA Preditiva</span></h2>
+      <p>Empresas tomam decisões importantes todo dia com base em intuição ou planilhas desatualizadas. Este projeto muda isso: o modelo aprende com os dados do próprio negócio e passa a antecipar eventos antes que ocorram.</p>
+    </div>
+    <div class="visao-right reveal-group">
+      <div class="visao-item">
+        <span class="visao-item-bullet">→</span>
+        <div>
+          <h3>Churn de clientes</h3>
+          <p>Detecta quem vai cancelar até 30 dias antes.</p>
+        </div>
+      </div>
+      <div class="visao-item">
+        <span class="visao-item-bullet">→</span>
+        <div>
+          <h3>Demanda de estoque</h3>
+          <p>Projeta compras sem ruptura nem excesso.</p>
+        </div>
+      </div>
+      <div class="visao-item">
+        <span class="visao-item-bullet">→</span>
+        <div>
+          <h3>Score de crédito</h3>
+          <p>Risco de inadimplência em tempo real.</p>
+        </div>
+      </div>
+      <div class="visao-item">
+        <span class="visao-item-bullet">→</span>
+        <div>
+          <h3>Detecção de anomalias</h3>
+          <p>Fraudes e falhas identificadas antes do estrago.</p>
+        </div>
+      </div>
+      <div class="visao-item">
+        <span class="visao-item-bullet">→</span>
+        <div>
+          <h3>Propensão de compra</h3>
+          <p>Score de conversão para cada lead na base.</p>
+        </div>
+      </div>
+      <div class="visao-item">
+        <span class="visao-item-bullet">→</span>
+        <div>
+          <h3>Projeção de receita</h3>
+          <p>Faturamento previsto para os próximos meses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ PROBLEMA / SOLUÇÃO — split card -->
+  <section class="ps-wrapper reveal" id="problema">
+    <div class="ps-header">
+      <div class="secao-label">Contexto</div>
+      <h2 class="secao-titulo">Antes <span class="destaque">&amp;</span> Depois</h2>
+      <p class="secao-sub">A maioria das empresas reage a problemas que já aconteceram.</p>
+    </div>
+    <div class="ps-split">
+      <div class="ps-lado antes">
+        <div class="ps-eyebrow antes">Sem o modelo</div>
+        <ul>
+          <li>Dados existem, mas não são aproveitados</li>
+          <li>Análises manuais lentas e com viés</li>
+          <li>Reação só depois do estrago</li>
+          <li>Planilhas estáticas sem previsão</li>
+          <li>Decisões baseadas em intuição</li>
+        </ul>
+      </div>
+      <div class="ps-lado depois">
+        <div class="ps-eyebrow depois">Com o modelo</div>
+        <ul>
+          <li>Padrões ocultos detectados automaticamente</li>
+          <li>Predições entregues onde a equipe já trabalha</li>
+          <li>Alertas proativos antes do problema</li>
+          <li>API REST pronta para integrar qualquer sistema</li>
+          <li>Retreinamento contínuo com novos dados</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ PIPELINE — linha do tempo -->
+  <section class="pipeline-wrapper reveal" id="pipeline">
+    <div class="secao-label">Processo</div>
+    <h2 class="secao-titulo">Como funciona</h2>
+    <p class="secao-sub">Do dado bruto à decisão, em cinco etapas.</p>
+    <div class="pipeline reveal-group">
+      <div class="pipe-etapa">
+        <div class="pipe-num">01</div>
+        <div class="pipe-conteudo">
+          <h3>Coleta &amp; Ingestão</h3>
+          <p>Conexão com PostgreSQL, APIs ou planilhas. Sem reestruturar a infraestrutura existente.</p>
+          <div class="pipe-tags"><span class="pipe-tag">PostgreSQL</span><span class="pipe-tag">Pandas</span><span class="pipe-tag">ETL</span></div>
+        </div>
+      </div>
+      <div class="pipe-etapa">
+        <div class="pipe-num">02</div>
+        <div class="pipe-conteudo">
+          <h3>Engenharia de Features</h3>
+          <p>Limpeza, médias móveis, sazonalidade e variáveis derivadas que amplificam o sinal preditivo.</p>
+          <div class="pipe-tags"><span class="pipe-tag">NumPy</span><span class="pipe-tag">Feature Engineering</span></div>
+        </div>
+      </div>
+      <div class="pipe-etapa">
+        <div class="pipe-num">03</div>
+        <div class="pipe-conteudo">
+          <h3>Treinamento &amp; Validação</h3>
+          <p>Cross-validation temporal para evitar data leakage. O melhor modelo para cada contexto é selecionado.</p>
+          <div class="pipe-tags"><span class="pipe-tag">Scikit-learn</span><span class="pipe-tag">XGBoost</span><span class="pipe-tag">SHAP</span></div>
+        </div>
+      </div>
+      <div class="pipe-etapa">
+        <div class="pipe-num">04</div>
+        <div class="pipe-conteudo">
+          <h3>Deploy via API</h3>
+          <p>Endpoint REST que retorna predição + score de confiança em menos de 80ms. Autenticação por token.</p>
+          <div class="pipe-tags"><span class="pipe-tag">Django REST</span><span class="pipe-tag">Docker</span></div>
+        </div>
+      </div>
+      <div class="pipe-etapa">
+        <div class="pipe-num">05</div>
+        <div class="pipe-conteudo">
+          <h3>Monitoramento Contínuo</h3>
+          <p>Drift nos dados detectado automaticamente. Alerta quando a acurácia cai e retreinamento agendado.</p>
+          <div class="pipe-tags"><span class="pipe-tag">Celery</span><span class="pipe-tag">Redis</span><span class="pipe-tag">Logs</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ CASOS DE USO — grid mosaico -->
+  <section class="casos-wrapper reveal" id="casos">
+    <div class="secao-label">Aplicações</div>
+    <h2 class="secao-titulo">Casos de uso</h2>
+    <p class="secao-sub">O modelo se adapta ao problema — não o contrário.</p>
+    <div class="casos-grid reveal-group">
+      <div class="caso destaque">
+        <span class="caso-icone">📉</span>
+        <h3>Previsão de Churn</h3>
+        <p>Identifica clientes com alta probabilidade de cancelamento nos próximos 30 dias, antes que tomem a decisão.</p>
+        <div class="caso-borda-ambar"></div>
+      </div>
+      <div class="caso">
+        <span class="caso-icone">📦</span>
+        <h3>Demanda de Estoque</h3>
+        <p>Projeta a necessidade de reposição considerando sazonalidade e histórico.</p>
+        <div class="caso-borda-ambar"></div>
+      </div>
+      <div class="caso">
+        <span class="caso-icone">💳</span>
+        <h3>Score de Crédito</h3>
+        <p>Risco de inadimplência avaliado em tempo real na concessão.</p>
+        <div class="caso-borda-ambar"></div>
+      </div>
+      <div class="caso">
+        <span class="caso-icone">⚠️</span>
+        <h3>Detecção de Anomalias</h3>
+        <p>Fraudes e desvios operacionais identificados antes do impacto.</p>
+        <div class="caso-borda-ambar"></div>
+      </div>
+      <div class="caso destaque">
+        <span class="caso-icone">📈</span>
+        <h3>Projeção de Receita</h3>
+        <p>Faturamento previsto com intervalos de confiança para os próximos meses. Apoia o planejamento financeiro sem achismo.</p>
+        <div class="caso-borda-ambar"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ MÉTRICAS — faixa escura, números grandes -->
+  <section class="metricas-wrapper" id="resultados">
+    <div class="metricas-inner reveal">
+      <div class="secao-label">Resultados</div>
+      <h2 class="secao-titulo" style="margin-bottom:2.5rem;">Números que importam</h2>
+      <div class="metricas-grid reveal-group">
+        <div class="metrica">
+          <div class="metrica-num">92%</div>
+          <div class="metrica-label">Acurácia média</div>
+          <div class="metrica-desc">nos modelos de classificação em produção</div>
+        </div>
+        <div class="metrica">
+          <div class="metrica-num">3×</div>
+          <div class="metrica-label">Redução de perdas</div>
+          <div class="metrica-desc">frente à decisão manual sem modelo</div>
+        </div>
+        <div class="metrica">
+          <div class="metrica-num">−40%</div>
+          <div class="metrica-label">Tempo de decisão</div>
+          <div class="metrica-desc">de análise manual para resposta automática</div>
+        </div>
+        <div class="metrica">
+          <div class="metrica-num">&lt;80ms</div>
+          <div class="metrica-label">Latência da API</div>
+          <div class="metrica-desc">resposta do endpoint em produção</div>
+        </div>
+        <div class="metrica">
+          <div class="metrica-num">0.89</div>
+          <div class="metrica-label">AUC-ROC médio</div>
+          <div class="metrica-desc">nos modelos de scoring avaliados</div>
+        </div>
+        <div class="metrica">
+          <div class="metrica-num">30d</div>
+          <div class="metrica-label">Antecedência</div>
+          <div class="metrica-desc">de previsão de churn com boa confiança</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑦ ARQUITETURA — coluna dupla com borda esquerda -->
+  <section class="arq-wrapper reveal" id="arquitetura">
+    <div class="secao-label">Técnico</div>
+    <h2 class="secao-titulo">Arquitetura</h2>
+    <p class="secao-sub">Cada camada tem uma responsabilidade clara.</p>
+    <div class="arq-grid reveal-group">
+      <div class="arq-bloco">
+        <div class="arq-item">
+          <div class="arq-item-label">Dados</div>
+          <h3>Ingestão &amp; Armazenamento</h3>
+          <p>Pipeline que centraliza múltiplas fontes num data store normalizado com versionamento de datasets.</p>
+        </div>
+        <div class="arq-item">
+          <div class="arq-item-label">Modelagem</div>
+          <h3>Treinamento &amp; Seleção</h3>
+          <p>Comparação sistemática de algoritmos com validação temporal. SHAP para explicabilidade de cada predição.</p>
+        </div>
+      </div>
+      <div class="arq-bloco">
+        <div class="arq-item">
+          <div class="arq-item-label">Serviço</div>
+          <h3>API REST</h3>
+          <p>Django REST Framework expondo o modelo com autenticação por token e resposta em JSON com score de confiança.</p>
+        </div>
+        <div class="arq-item">
+          <div class="arq-item-label">Observabilidade</div>
+          <h3>Monitoramento</h3>
+          <p>Logs de predição, detecção de drift nos dados de entrada e alertas automáticos quando a qualidade cai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑧ TECNOLOGIAS — lista por categoria -->
+  <section class="techs-wrapper reveal" id="tecnologias">
+    <div class="secao-label">Stack</div>
+    <h2 class="secao-titulo">Tecnologias</h2>
+    <p class="secao-sub">Escolhidas pela maturidade e ecossistema para ML em produção.</p>
+    <div class="techs-grid reveal-group">
+      <div class="tech-grupo">
+        <div class="tech-grupo-label">Linguagem &amp; Dados</div>
+        <div class="tech-lista">
+          <span class="tech-item">Python 3.11</span>
+          <span class="tech-item">Pandas</span>
+          <span class="tech-item">NumPy</span>
+          <span class="tech-item">PostgreSQL</span>
+        </div>
+      </div>
+      <div class="tech-grupo">
+        <div class="tech-grupo-label">Machine Learning</div>
+        <div class="tech-lista">
+          <span class="tech-item">Scikit-learn</span>
+          <span class="tech-item">XGBoost</span>
+          <span class="tech-item">LightGBM</span>
+          <span class="tech-item">SHAP</span>
+        </div>
+      </div>
+      <div class="tech-grupo">
+        <div class="tech-grupo-label">Backend &amp; API</div>
+        <div class="tech-lista">
+          <span class="tech-item">Django</span>
+          <span class="tech-item">Django REST Framework</span>
+          <span class="tech-item">Celery</span>
+          <span class="tech-item">Redis</span>
+        </div>
+      </div>
+      <div class="tech-grupo">
+        <div class="tech-grupo-label">Visualização</div>
+        <div class="tech-lista">
+          <span class="tech-item">Matplotlib</span>
+          <span class="tech-item">Seaborn</span>
+          <span class="tech-item">Plotly</span>
+        </div>
+      </div>
+      <div class="tech-grupo">
+        <div class="tech-grupo-label">Infraestrutura</div>
+        <div class="tech-lista">
+          <span class="tech-item">Docker</span>
+          <span class="tech-item">Git</span>
+          <span class="tech-item">Linux</span>
+        </div>
+      </div>
+      <div class="tech-grupo">
+        <div class="tech-grupo-label">Qualidade</div>
+        <div class="tech-lista">
+          <span class="tech-item">Pytest</span>
+          <span class="tech-item">Black</span>
+          <span class="tech-item">Flake8</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑨ DESAFIOS — timeline vertical -->
+  <section class="aprend-wrapper reveal" id="desafios">
+    <div class="secao-label">Processo</div>
+    <h2 class="secao-titulo">Desafios &amp; Aprendizados</h2>
+    <p class="secao-sub">Os problemas mais difíceis — e o que ficou de cada um.</p>
+    <div class="aprend-lista reveal-group">
+      <div class="aprend-item">
+        <div class="aprend-num">01</div>
+        <div class="aprend-conteudo">
+          <span class="aprend-tag">Data Leakage</span>
+          <h3>O modelo perfeito que não funcionava</h3>
+          <p>99% no teste, péssimo em produção. A causa: variáveis do futuro contaminando o treino. Solução: pipeline de validação com splits estritamente temporais.</p>
+        </div>
+      </div>
+      <div class="aprend-item">
+        <div class="aprend-num">02</div>
+        <div class="aprend-conteudo">
+          <span class="aprend-tag">Classes Desbalanceadas</span>
+          <h3>Acertar 98% sendo inútil</h3>
+          <p>Um modelo que diz "não vai acontecer" para tudo acerta quase sempre — mas não detecta nada. SMOTE, ajuste de pesos e AUC-ROC como métrica resolveram.</p>
+        </div>
+      </div>
+      <div class="aprend-item">
+        <div class="aprend-num">03</div>
+        <div class="aprend-conteudo">
+          <span class="aprend-tag">Model Drift</span>
+          <h3>O mundo muda, o modelo envelhece</h3>
+          <p>Comportamento de 2024 é diferente de 2022. Implementei monitoramento de drift e retreinamento periódico para manter aderência à realidade.</p>
+        </div>
+      </div>
+      <div class="aprend-item">
+        <div class="aprend-num">04</div>
+        <div class="aprend-conteudo">
+          <span class="aprend-tag">Adoção</span>
+          <h3>Predição sem explicação não convence</h3>
+          <p>Gestores precisam entender o porquê para confiar. SHAP integrado para gerar explicações em linguagem natural aumentou significativamente a adoção.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑩ PRÓXIMOS PASSOS — grid mosaico com status -->
+  <section class="proximos-wrapper reveal" id="proximos">
+    <div class="secao-label">Roadmap</div>
+    <h2 class="secao-titulo">Próximos passos</h2>
+    <p class="secao-sub">O que está em construção e o que vem depois.</p>
+    <div class="proximos-lista reveal-group">
+      <div class="proximo">
+        <div class="proximo-status ativo"><span class="proximo-dot"></span>Em desenvolvimento</div>
+        <h3>Dashboard visual</h3>
+        <p>Interface com gráficos de tendência e alertas configuráveis. Sem precisar acessar a API diretamente.</p>
+      </div>
+      <div class="proximo">
+        <div class="proximo-status ativo"><span class="proximo-dot"></span>Em desenvolvimento</div>
+        <h3>Séries temporais multivariadas</h3>
+        <p>Previsão de demanda considerando variáveis externas — datas comemorativas, clima, indicadores econômicos.</p>
+      </div>
+      <div class="proximo">
+        <div class="proximo-status planejado"><span class="proximo-dot"></span>Planejado</div>
+        <h3>AutoML</h3>
+        <p>Pipeline automatizado que seleciona e otimiza o melhor algoritmo para cada novo problema.</p>
+      </div>
+      <div class="proximo">
+        <div class="proximo-status planejado"><span class="proximo-dot"></span>Planejado</div>
+        <h3>Relatórios automáticos</h3>
+        <p>PDF semanal com predições, alertas e tendências detectadas, enviado direto para os gestores.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑪ CONTATO -->
+  <section class="contato-wrapper" id="contato">
+    <div class="contato-inner reveal">
+      <div>
+        <h2 class="contato-titulo">Contato <br><br />Precisa de <span class="destaque">respostas</span>?</h2>
+        <p class="contato-desc">Se o seu negócio tem histórico e decisões repetitivas que poderiam ser melhores, IA preditiva provavelmente resolve. Me conta o contexto.</p>
+        <div class="contato-btns">
+          <a href="https://mail.google.com/mail/?view=cm&to=kaiquedevv@gmail.com" target="_blank" class="btn">Enviar e-mail</a>
+          <a href="https://github.com/KaykezDev" target="_blank" class="btn-ghost">GitHub</a>
+        </div>
+      </div>
+      <div class="contato-dados">
+        <div class="contato-dado">
+          <span class="contato-dado-label">E-mail</span>
+          <span class="contato-dado-valor">kaiquedevv@gmail.com</span>
+        </div>
+        <div class="contato-dado">
+          <span class="contato-dado-label">LinkedIn</span>
+          <span class="contato-dado-valor">linkedin.com/in/kaíque-dev</span>
+        </div>
+        <div class="contato-dado">
+          <span class="contato-dado-label">GitHub</span>
+          <span class="contato-dado-valor">github.com/KaykezDev</span>
+        </div>
+        <div class="contato-dado">
+          <span class="contato-dado-label">Localização</span>
+          <span class="contato-dado-valor">Rio de Janeiro, BR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Kaíque dev. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal, .reveal-group').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
